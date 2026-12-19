@@ -1,0 +1,6 @@
+{
+  "name": "Uva Provincial Financial Management System (UPFMS)",
+  "description": "Trilingual (Sinhala / Tamil / English) Government Financial Management and Monitoring Portal for the Uva Provincial Financial Management Office, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
